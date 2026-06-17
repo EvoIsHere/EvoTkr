@@ -7,3 +7,4 @@ def add():
 print(add())
 
 print("aaryaman")
+print("rishik")
